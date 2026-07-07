@@ -66,6 +66,7 @@ $(_p2771_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_TARGET
 	@cp $(INSTALLED_RECOVERYIMAGE_TARGET) $(dir $@)/
 	@cp $(QUILL_BL)/tegra186-quill-p3310-1000-c03-00-base.dtb $(dir $@)/tegra186-quill-p3310-1000-c03-00-base-bl.dtb
 	@cp $(DTB_PATH)/tegra186-quill-p3310-1000-c03-00-base.dtb $(dir $@)/
+	@cp $(DTB_PATH)/dtbo_t18x.img $(dir $@)/dtbo.img
 	@cp $(QUILL_BCT)/*3310* $(dir $@)/
 	@cp $(QUILL_BCT)/emmc.cfg $(dir $@)/
 	@cp $(QUILL_BCT)/*_scr.cfg $(dir $@)/
@@ -105,6 +106,7 @@ $(_p3636-p3509_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_
 	@cp $(INSTALLED_RECOVERYIMAGE_TARGET) $(dir $@)/
 	@cp $(QUILL_BL)/tegra186-p3636-0001-p3509-0000-a01.dtb $(dir $@)/tegra186-p3636-0001-p3509-0000-a01-bl.dtb
 	@cp $(DTB_PATH)/tegra186-p3636-0001-p3509-0000-a01-android.dtb $(dir $@)/
+	@cp $(DTB_PATH)/dtbo_t18x.img $(dir $@)/dtbo.img
 	@cp $(QUILL_BCT)/*3636* $(dir $@)/
 	@cp $(QUILL_BCT)/emmc.cfg $(dir $@)/
 	@cp $(QUILL_BCT)/*_scr.cfg $(dir $@)/
