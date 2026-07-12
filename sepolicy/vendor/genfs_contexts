@@ -1,2 +1,7 @@
 genfscon sysfs /devices/platform/gpio-keys/wakeup	u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/c2a0000.rtc/wakeup	u:object_r:sysfs_wakeup:s0
+
+# Usb
+genfscon sysfs /devices/platform/3520000.padctl/usb2-0/3520000.padctl:ports:usb2-0:connector/power_supply/usb-charger-0	u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/3530000.usb										u:object_r:sysfs_usb:s0
+genfscon sysfs /devices/platform/3550000.usb/udc									u:object_r:sysfs_udc:s0
