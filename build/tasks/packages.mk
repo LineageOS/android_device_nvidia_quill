@@ -44,6 +44,7 @@ endif
 _p2771_package_archive := $(call intermediates-dir-for,ETC,p2771_flash_package)/p2771_flash_package.txz
 
 $(_p2771_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_TARGET) $(INSTALLED_KERNEL_TARGET) $(INSTALLED_RECOVERYIMAGE_TARGET) $(INSTALLED_TOS_TARGET) $(AWK_HOST) $(TOYBOX_HOST) $(AVBTOOL_HOST) $(SMD_GEN_HOST)
+	@rm -f $(abspath $@)
 	@mkdir -p $(dir $@)/tegraflash
 	@mkdir -p $(dir $@)/scripts
 	@cp $(TEGRAFLASH_PATH)/* $(dir $@)/tegraflash/
@@ -81,6 +82,7 @@ p2771_flash_package: $(PRODUCT_OUT)/p2771_flash_package.txz
 _p3636-p3509_package_archive := $(call intermediates-dir-for,ETC,p3636-p3509_flash_package)/p3636-p3509_flash_package.txz
 
 $(_p3636-p3509_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_TARGET) $(INSTALLED_KERNEL_TARGET) $(INSTALLED_RECOVERYIMAGE_TARGET) $(INSTALLED_TOS_TARGET) $(AWK_HOST) $(TOYBOX_HOST) $(AVBTOOL_HOST) $(SMD_GEN_HOST)
+	@rm -f $(abspath $@)
 	@mkdir -p $(dir $@)/tegraflash
 	@mkdir -p $(dir $@)/scripts
 	@cp $(TEGRAFLASH_PATH)/* $(dir $@)/tegraflash/
