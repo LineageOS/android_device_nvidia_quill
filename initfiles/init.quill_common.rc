@@ -18,6 +18,9 @@ on boot
     # CPU governor scaling settings
     write /sys/devices/system/cpu/cpufreq/schedutil/up_rate_limit_us 0
 
+on early-fs
+    start vold
+
 on fs
     # Assuming system takes 1GB runtime RAM, dedeuct it from GPU comptag memory allocation
     write /sys/devices/gpu.0/comptag_mem_deduct 1024

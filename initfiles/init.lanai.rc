@@ -22,8 +22,11 @@ on init
     enable vendor.bluetooth-default
 
 on fs
-    mount_all /vendor/etc/fstab.lanai
+    mount_all /vendor/etc/fstab.lanai --early
     swapon_all /vendor/etc/fstab.lanai
+
+on late-fs
+    mount_all /vendor/etc/fstab.lanai --late
 
 service vendor.bluetooth-1-1 /vendor/bin/hw/android.hardware.bluetooth@1.1-service
     override

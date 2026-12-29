@@ -21,5 +21,8 @@ on init
     setprop ro.boot.product.hardware.sku quill
 
 on fs
-    mount_all /vendor/etc/fstab.${ro.hardware}
+    mount_all /vendor/etc/fstab.${ro.hardware} --early
     swapon_all /vendor/etc/fstab.${ro.hardware}
+
+on late-fs
+    mount_all /vendor/etc/fstab.${ro.hardware} --late
